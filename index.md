@@ -13,23 +13,25 @@ title: Portfolio
       </p>
 
       <p class="hero-blurb">
-    Biomedical engineering graduate specializing in experimental system design,
-    biomedical signal processing and translational research.
-    </p>
+        Biomedical engineering graduate focused on experimental system design, biomedical signal processing and research that
+        leads to clinical impact.
+      </p>
 
-    <p class="hero-blurb">
-    Experience across medical devices, wet-lab experimentation and microscale biomedical systems, with an emphasis on research-driven engineering.
-    </p>
+      <p class="hero-blurb">
+        Hands-on project and lab experience across a cerebrovascular flow simulator, ECG signal analysis, CL2 cell culture,
+        radiation therapy simulation and wearable BioMEMS design.
+      </p>
 
+      <p class="hero-blurb">
+        Richmond Hill, ON · Open to research roles in the Greater Toronto Area
+      </p>
 
       <div class="hero-actions">
         <a href="#projects" class="btn-primary">View Projects</a>
-       <a href="{{ site.baseurl }}/assets/pdf/Aiden_Van_Greuning_November_2026_Resume.pdf"
-       class="btn-secondary"
-       target="_blank"
-       rel="noopener noreferrer">
-       View Resume
-       </a>
+        <a href="{{ site.baseurl }}/assets/pdf/Aiden_Van_Greuning_November_2026_Resume.pdf"
+           class="btn-secondary"
+           target="_blank"
+           rel="noopener noreferrer">View Resume</a>
       </div>
     </div>
 
@@ -41,20 +43,36 @@ title: Portfolio
   </div>
 </section>
 
-I’m a Biomedical Engineering graduate with hands-on experience across experimental system design, signal processing and applied biomedical research. My work includes developing a low-cost cerebrovascular flow pump for interventional neuroradiology training, alongside experience in wet-lab techniques, computational analysis, microscale biomedical systems and radiation-based medical technologies.
-
-I’m broadly interested in biomedical research and engineering — spanning medical devices, radiation therapy and medical physics, cell and tissue engineering, BioMEMS and molecular-scale technologies — with a focus on translating theory into practical, accessible solutions.
-
----
 <div class="section-soft">
-  <h2>Areas of Interest & Experience</h2>
+  <h2>At a glance</h2>
+  <ul>
+    <li>Capstone: low-cost (~$600) cerebrovascular flow simulator, completed independently</li>
+    <li>ECG classification pipeline: feature analysis on 28 clinical recordings in MATLAB</li>
+    <li>CL2 cell culture, aseptic technique and microscopy</li>
+    <li>Certified: GCP · TCPS 2 · Health Canada Division 5 · Medical Devices · Lean Six Sigma</li>
+  </ul>
+</div>
+
+I'm a Biomedical Engineering graduate from Toronto Metropolitan University with hands-on experience across experimental system design, signal processing and applied biomedical research. My work includes independently building a low-cost cerebrovascular flow simulator for interventional neuroradiology training, alongside wet-lab cell culture, ECG signal analysis, radiation therapy simulation and conceptual BioMEMS design.
+
+I'm drawn to research that moves from the lab toward patients, across medical devices, radiation therapy and medical physics, cell and tissue engineering, BioMEMS and molecular-scale technologies, with a focus on turning theory into practical solutions that reach the people who need them.
+
+<div class="section-soft">
+  <h2>Experience</h2>
   <ul>
     <li>Biomedical signal processing and data analysis</li>
     <li>Experimental system design and prototyping</li>
-    <li>Cell culture and wet-lab techniques</li>
-    <li>Radiation therapy, medical imaging and computational dose modeling</li>
-    <li>Tissue engineering, BioMEMS and microscale systems</li>
-    <li>Research-driven problem solving and collaboration</li>
+    <li>CL2 cell culture and wet-lab techniques</li>
+    <li>Radiation therapy simulation and Monte Carlo dose modeling</li>
+    <li>Conceptual BioMEMS and microfluidic design</li>
+  </ul>
+
+  <h2>Research Interests</h2>
+  <ul>
+    <li>Translational and clinical research</li>
+    <li>Cell and tissue engineering</li>
+    <li>Medical physics and radiation therapy</li>
+    <li>BioMEMS and molecular-scale technologies</li>
   </ul>
 </div>
 
