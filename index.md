@@ -86,7 +86,7 @@ I'm drawn to research that moves from the lab toward patients, across medical de
       <h3>Low-Cost Cerebrovascular Flow Pump</h3>
       <p class="project-meta">Capstone · Experimental System Design</p>
       <p>
-        Independently designed and built a low-cost, Arduino-controlled pulsatile flow system to replicate physiological cerebral blood flow for interventional neuroradiology training and research.
+        Independently designed and built a low-cost (~$600), Arduino-controlled flow simulator to model cerebral blood flow for interventional neuroradiology training and research.
       </p>
     </a>
   </div>
@@ -104,23 +104,23 @@ I'm drawn to research that moves from the lab toward patients, across medical de
 
     <a href="{{ site.baseurl }}/projects/signal-processing-cerebromicrovascular-disease" class="project-card">
       <h3>ECG Signal Processing in Elderly Diabetes and Cerebromicrovascular Disease</h3>
-      <p class="project-meta">Data Analysis & Algorithms</p>
+      <p class="project-meta">Biosignal Analysis & Machine Learning</p>
       <p>
-        Applied signal processing and machine learning techniques to ECG data to extract clinically relevant features and evaluate classification performance in diabetic cerebromicrovascular disease.
+        Performed feature analysis on ECG recordings for the second stage of a study of diabetic cerebromicrovascular disease, evaluating exploratory machine-learning classification on a small sample (28 recordings)
       </p>
     </a>
 
     <a href="{{ site.baseurl }}/projects/radiation-therapy-simulation-and-research" class="project-card">
       <h3>Radiation Therapy Simulation & Treatment Planning Concepts</h3>
-      <p class="project-meta">Medical Physics & Computational Modeling</p>
+      <p class="project-meta">Medical Physics & Simulation</p>
       <p>
-        Developed theoretical and computational expertise in radiation therapy through simulation-based labs involving LINAC systems, radiation interactions and dose calculation.
+        Built foundational understanding of radiation therapy through simulation-based labs covering LINAC systems, radiation interactions and dose calculation.
       </p>
     </a>
 
     <a href="{{ site.baseurl }}/projects/conceptual-eeg-and-biomems-device-design" class="project-card">
       <h3>Conceptual BioMEMS Wearable for Habit Relapse Prediction</h3>
-      <p class="project-meta">Systems Design & Miniaturization</p>
+      <p class="project-meta">Conceptual Design & BioMEMS</p>
       <p>
        Conceptualized a wearable BioMEMS system integrating neural and biochemical sensing to explore early prediction of stress-driven habit relapse.
       </p>
