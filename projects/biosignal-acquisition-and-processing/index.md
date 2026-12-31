@@ -102,38 +102,38 @@ Each lab used a standard method chosen for a stated reason:
 
 **Signals and Systems II**
 
-📄 <a href="{{ site.baseurl }}/assets/pdf/signals-2-lab-1.pdf" target="_blank" rel="noopener"><strong>Lab 1: Pulse Oximetry and Blood Pressure (PDF)</strong></a>
+📄 <a href="{{ site.baseurl }}/assets/pdf/signals-2-lab-1.pdf" target="_blank" rel="noopener"><strong>Signals and Systems II Lab 1: Pulse Oximetry and Blood Pressure (PDF)</strong></a>
 <em>Biopac recordings of heart rate, PPG, SpO2 and blood pressure, processed in MATLAB.</em>
 
-📄 <a href="{{ site.baseurl }}/assets/pdf/signals-2-lab-2.pdf" target="_blank" rel="noopener"><strong>Lab 2: EMG Short-Time Analysis (PDF)</strong></a>
+📄 <a href="{{ site.baseurl }}/assets/pdf/signals-2-lab-2.pdf" target="_blank" rel="noopener"><strong>Signals and Systems II Lab 2: EMG Short-Time Analysis (PDF)</strong></a>
 <em>Windowed EMG features, window-size comparison and regression against force.</em>
 
-📄 <a href="{{ site.baseurl }}/assets/pdf/signals-2-lab-3.pdf" target="_blank" rel="noopener"><strong>Lab 3: ECG Recording, Einthoven's Law and Filtering (PDF)</strong></a>
+📄 <a href="{{ site.baseurl }}/assets/pdf/signals-2-lab-3.pdf" target="_blank" rel="noopener"><strong>Signals and Systems II Lab 3: ECG Recording, Einthoven's Law and Filtering (PDF)</strong></a>
 <em>Bipolar limb-lead ECG, Einthoven estimates, synchronized averaging, motion artifacts and Butterworth and Chebyshev filter comparison.</em>
 
-📄 <a href="{{ site.baseurl }}/assets/pdf/signals-2-lab-4.pdf" target="_blank" rel="noopener"><strong>Lab 4: EEG Recording and Band Analysis (PDF)</strong></a>
+📄 <a href="{{ site.baseurl }}/assets/pdf/signals-2-lab-4.pdf" target="_blank" rel="noopener"><strong>Signals and Systems II Lab 4: EEG Recording and Band Analysis (PDF)</strong></a>
 <em>10–20 EEG recordings, band-pass filter design and band isolation across eyes-open, eyes-closed and artifact conditions.</em>
 
 **Biomedical Signal Analysis**
 
-📄 <a href="{{ site.baseurl }}/assets/pdf/signal-analysis-lab-1.pdf" target="_blank" rel="noopener"><strong>Lab 1: Synchronized Averaging of Evoked Potentials (PDF)</strong></a>
+📄 <a href="{{ site.baseurl }}/assets/pdf/signal-analysis-lab-1.pdf" target="_blank" rel="noopener"><strong>Biomedical Signal Analysis Lab 1: Synchronized Averaging of Evoked Potentials (PDF)</strong></a>
 <em>Ensemble averaging of provided evoked-potential records, with SNR and Euclidean distance.</em>
 
-📄 <a href="{{ site.baseurl }}/assets/pdf/ecg-filtering-report.pdf" target="_blank" rel="noopener"><strong>Lab 2: ECG Filtering (PDF)</strong></a>
+📄 <a href="{{ site.baseurl }}/assets/pdf/ecg-filtering-report.pdf" target="_blank" rel="noopener"><strong>Biomedical Signal Analysis Lab 2: ECG Filtering (PDF)</strong></a>
 <em>Notch, Hanning low-pass and derivative-based high-pass filters, individually and combined.</em>
 
-📄 <a href="{{ site.baseurl }}/assets/pdf/pan-tompkins-qrs-detection-report.pdf" target="_blank" rel="noopener"><strong>Lab 3: Pan–Tompkins QRS Detection (PDF)</strong></a>
+📄 <a href="{{ site.baseurl }}/assets/pdf/pan-tompkins-qrs-detection-report.pdf" target="_blank" rel="noopener"><strong>Biomedical Signal Analysis Lab 3: Pan–Tompkins QRS Detection (PDF)</strong></a>
 <em>Frequency-domain analysis of each algorithm stage and QRS detection on four ECG files.</em>
 
 **Rehabilitation Engineering**
 
-📄 <a href="{{ site.baseurl }}/assets/pdf/rehab-lab-1.pdf" target="_blank" rel="noopener"><strong>Lab 1: EMG, FES and Muscle Fatigue (PDF)</strong></a>
+📄 <a href="{{ site.baseurl }}/assets/pdf/rehab-lab-1.pdf" target="_blank" rel="noopener"><strong>Rehabilitation Engineering Lab 1: EMG, FES and Muscle Fatigue (PDF)</strong></a>
 <em>EMG and force processing, fatigue under 30 Hz and 60 Hz stimulation, and motor threshold.</em>
 
-📄 <a href="{{ site.baseurl }}/assets/pdf/rehab-lab-2.pdf" target="_blank" rel="noopener"><strong>Lab 2: Accelerometer-Based Balance Analysis (PDF)</strong></a>
+📄 <a href="{{ site.baseurl }}/assets/pdf/rehab-lab-2.pdf" target="_blank" rel="noopener"><strong>Rehabilitation Engineering Lab 2: Accelerometer-Based Balance Analysis (PDF)</strong></a>
 <em>Cross-correlation, RMSE and stabilograms from accelerometer balance recordings.</em>
 
-📄 <a href="{{ site.baseurl }}/assets/pdf/force-plate-posturography-report.pdf" target="_blank" rel="noopener"><strong>Lab 3: Force-Plate Posturography (PDF)</strong></a>
+📄 <a href="{{ site.baseurl }}/assets/pdf/force-plate-posturography-report.pdf" target="_blank" rel="noopener"><strong>Rehabilitation Engineering Lab 3: Force-Plate Posturography (PDF)</strong></a>
 <em>Center-of-pressure measures and soleus and tibialis EMG during quiet standing and sway.</em>
 
 </div>
