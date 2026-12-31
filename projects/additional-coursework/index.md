@@ -157,7 +157,7 @@ Eight laboratory reports:
 The reports discuss sources of error such as reused samples and equipment limits, and some results differed from the literature.
 
 <figure>
-  <img src="{{ site.baseurl }}/assets/images/coursework/fatigue-fractured-bone.jpg"
+  <img src="{{ site.baseurl }}/assets/images/coursework/fatigue-fractured-bone.png"
        alt="Rotating-bending fatigue setup and fractured bone sample">
   <figcaption>
     Rotating-bending fatigue setup and fractured bone sample. Group lab photo.
@@ -186,14 +186,6 @@ The reports discuss sources of error such as reused samples and equipment limits
 
 - **Bioartificial kidney paper:** an individual short case study
 - **Infographic:** a collaborative project. Image credits are listed on the infographic
-
-<figure>
-  <img src="{{ site.baseurl }}/assets/images/coursework/infographic-thumbnail.png"
-       alt="Anatomy infographic thumbnail">
-  <figcaption>
-    Infographic completed collaboratively. Image credits are listed on the infographic.
-  </figcaption>
-</figure>
 
 {: .notice--secondary}
 📄 <a href="{{ site.baseurl }}/assets/pdf/bioartificial-kidney-paper.pdf" target="_blank" rel="noopener"><strong>Anatomy Research Paper: Bioartificial Kidneys (PDF)</strong></a><br>
