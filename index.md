@@ -126,6 +126,23 @@ I'm drawn to research that moves from the lab toward patients, across medical de
       </p>
     </a>
 
+    <a href="{{ site.baseurl }}/projects/biosignal-acquisition-and-processing" class="project-card">
+      <h3>Biosignal Acquisition & Processing Laboratory Portfolio</h3>
+      <p class="project-meta">ECG · EEG · EMG · Posturography</p>
+      <p>
+        Recorded and analyzed ECG, EEG, EMG, pulse oximetry, blood pressure, accelerometer and force-plate signals using Biopac and Vernier systems, and applied ECG filter design, Pan–Tompkins QRS detection, synchronized averaging and windowed feature extraction in MATLAB.
+      </p>
+    </a>
+
+    <a href="{{ site.baseurl }}/projects/additional-coursework" class="project-card">
+      <h3>Additional Coursework Portfolio</h3>
+      <p class="project-meta">Labs, Reports & Design Work</p>
+      <p>
+        Laboratory reports, literature reviews and design assignments from seven further courses, covering cardiovascular CFD in SimVascular, human-computer interaction, rehabilitation engineering, biomaterials, biomechanics, anatomy and physiology.
+      </p>
+    </a>
+
+    
   </div>
 </section>
 
