@@ -53,8 +53,8 @@ Together the work covers computational simulation, mechanical and materials test
 </figure>
 
 {: .notice--secondary}
-📄 <a href="{{ site.baseurl }}/assets/pdf/cfd-report-1.pdf" target="_blank" rel="noopener"><strong>CFD Report 1: Aortic Coarctation Model and Mesh Convergence (PDF)</strong></a><br>
-📄 <a href="{{ site.baseurl }}/assets/pdf/cfd-report-2.pdf" target="_blank" rel="noopener"><strong>CFD Report 2: Benchtop Flow Loop Compared with Analytical and CFD Estimates (PDF)</strong></a>
+📄 <a href="{{ site.baseurl }}/assets/pdf/cfd-report-1.pdf" target="_blank" rel="noopener"><strong>Cardiovascular Biomechanics Design Project 1 Report: Aortic Coarctation Model and Mesh Convergence (PDF)</strong></a><br>
+📄 <a href="{{ site.baseurl }}/assets/pdf/cfd-report-2.pdf" target="_blank" rel="noopener"><strong>Cardiovascular Biomechanics Design Project 2 Report: Benchtop Flow Loop Compared with Analytical and CFD Estimates (PDF)</strong></a>
 
 ---
 
@@ -87,9 +87,9 @@ Together the work covers computational simulation, mechanical and materials test
 </figure>
 
 {: .notice--secondary}
-📄 <a href="{{ site.baseurl }}/assets/pdf/vr-therapy-hci-report.pdf" target="_blank" rel="noopener"><strong>Applications of Virtual Reality in Physical and Mental Therapy (PDF)</strong></a><br>
-📄 <a href="{{ site.baseurl }}/assets/pdf/hci-lab-1.pdf" target="_blank" rel="noopener"><strong>HCI Lab 1: Psychophysics Pilot and Consent Form (PDF)</strong></a><br>
-📄 <a href="{{ site.baseurl }}/assets/pdf/hci-lab-2.pdf" target="_blank" rel="noopener"><strong>HCI Lab 2: Fall-Detection Interface Design (PDF)</strong></a>
+📄 <a href="{{ site.baseurl }}/assets/pdf/vr-therapy-hci-report.pdf" target="_blank" rel="noopener"><strong>Human-Computer Interaction Research Project: Virtual Reality in Physical and Mental Therapy (PDF)</strong></a><br>
+📄 <a href="{{ site.baseurl }}/assets/pdf/hci-lab-1.pdf" target="_blank" rel="noopener"><strong>Human-Computer Interaction Lab 1: Threshold Detection (summary, table, chart and consent form template) (PDF)</strong></a><br>
+📄 <a href="{{ site.baseurl }}/assets/pdf/hci-lab-2.pdf" target="_blank" rel="noopener"><strong>Human-Computer Interaction Lab 2: Biomedical User Interface Development (PDF)</strong></a>
 
 ---
 
@@ -114,9 +114,9 @@ Both projects were paper-based. Nothing was built or clinically tested.
 The course's EMG/FES and posturography labs are included on the [Biosignal page]({{ site.baseurl }}/projects/biosignal-acquisition-and-processing/).
 
 {: .notice--secondary}
-📄 <a href="{{ site.baseurl }}/assets/pdf/dvt-report-anonymized.pdf" target="_blank" rel="noopener"><strong>DVT Literature Review and Case Study (PDF)</strong></a><br>
-📄 <a href="{{ site.baseurl }}/assets/pdf/dvt-presentation-anonymized.pdf" target="_blank" rel="noopener"><strong>DVT Literature Review and Case Study Presentation (PDF)</strong></a><br>
-📄 <a href="{{ site.baseurl }}/assets/pdf/long-term-care-room-design.pdf" target="_blank" rel="noopener"><strong>Long-Term-Care Room Design (PDF)</strong></a>
+📄 <a href="{{ site.baseurl }}/assets/pdf/dvt-report-anonymized.pdf" target="_blank" rel="noopener"><strong>Rehab Engineering Project: Deep Vein Thrombosis Report (PDF)</strong></a><br>
+📄 <a href="{{ site.baseurl }}/assets/pdf/dvt-presentation-anonymized.pdf" target="_blank" rel="noopener"><strong>Rehab Engineering Project: Deep Vein Thrombosis Presentation (PDF)</strong></a><br>
+📄 <a href="{{ site.baseurl }}/assets/pdf/long-term-care-room-design.pdf" target="_blank" rel="noopener"><strong>Rehabilitation Engineering Design Assignment (PDF)</strong></a>
 
 ---
 
@@ -135,9 +135,9 @@ The course's EMG/FES and posturography labs are included on the [Biosignal page]
 The reports discuss sources of error such as reused samples and equipment limits, and some results differed from the literature.
 
 {: .notice--secondary}
-📄 <a href="{{ site.baseurl }}/assets/pdf/ptfe-review.pdf" target="_blank" rel="noopener"><strong>PTFE in the Biomedical Sector: Review (PDF)</strong></a><br>
-📄 <a href="{{ site.baseurl }}/assets/pdf/corrosion-lab.pdf" target="_blank" rel="noopener"><strong>Corrosion of Metals Lab (PDF)</strong></a><br>
-📄 <a href="{{ site.baseurl }}/assets/pdf/xrd-lab.pdf" target="_blank" rel="noopener"><strong>XRD Film Identification Lab (PDF)</strong></a>
+📄 <a href="{{ site.baseurl }}/assets/pdf/ptfe-review.pdf" target="_blank" rel="noopener"><strong>Polytetrafluoroethylene in the Biomedical Sector: A Comprehensive Review of its Properties & Applications (PDF)</strong></a><br>
+📄 <a href="{{ site.baseurl }}/assets/pdf/corrosion-lab.pdf" target="_blank" rel="noopener"><strong>Biomaterials Lab 2: Corrosion (PDF)</strong></a><br>
+📄 <a href="{{ site.baseurl }}/assets/pdf/xrd-lab.pdf" target="_blank" rel="noopener"><strong>Biomaterials Lab 1: XRD Film Identification (PDF)</strong></a>
 
 ---
 
@@ -165,14 +165,14 @@ The reports discuss sources of error such as reused samples and equipment limits
 </figure>
 
 {: .notice--secondary}
-📄 <a href="{{ site.baseurl }}/assets/pdf/biomechanics-lab-1-torsion.pdf" target="_blank" rel="noopener"><strong>Lab 1: Torsion (PDF)</strong></a><br>
-📄 <a href="{{ site.baseurl }}/assets/pdf/biomechanics-lab-2-bending.pdf" target="_blank" rel="noopener"><strong>Lab 2: Bending (PDF)</strong></a><br>
-📄 <a href="{{ site.baseurl }}/assets/pdf/biomechanics-lab-3-fatigue.pdf" target="_blank" rel="noopener"><strong>Lab 3: Fatigue (PDF)</strong></a><br>
-📄 <a href="{{ site.baseurl }}/assets/pdf/biomechanics-lab-4-hardness.pdf" target="_blank" rel="noopener"><strong>Lab 4: Hardness (PDF)</strong></a><br>
-📄 <a href="{{ site.baseurl }}/assets/pdf/biomechanics-lab-5-gait-analysis-2.pdf" target="_blank" rel="noopener"><strong>Lab 5: Gait Analysis 2 (PDF)</strong></a><br>
-📄 <a href="{{ site.baseurl }}/assets/pdf/biomechanics-lab-6-ecg.pdf" target="_blank" rel="noopener"><strong>Lab 6: ECG (PDF)</strong></a><br>
-📄 <a href="{{ site.baseurl }}/assets/pdf/biomechanics-lab-7-gait-analysis-1.pdf" target="_blank" rel="noopener"><strong>Lab 7: Gait Analysis 1 (PDF)</strong></a><br>
-📄 <a href="{{ site.baseurl }}/assets/pdf/biomechanics-lab-8-emg.pdf" target="_blank" rel="noopener"><strong>Lab 8: EMG (PDF)</strong></a>
+📄 <a href="{{ site.baseurl }}/assets/pdf/biomechanics-lab-1-torsion.pdf" target="_blank" rel="noopener"><strong>Biomechanics Lab 1: Torsion (PDF)</strong></a><br>
+📄 <a href="{{ site.baseurl }}/assets/pdf/biomechanics-lab-2-bending.pdf" target="_blank" rel="noopener"><strong>Biomechanics Lab 2: Bending (PDF)</strong></a><br>
+📄 <a href="{{ site.baseurl }}/assets/pdf/biomechanics-lab-3-fatigue.pdf" target="_blank" rel="noopener"><strong>Biomechanics Lab 3: Fatigue (PDF)</strong></a><br>
+📄 <a href="{{ site.baseurl }}/assets/pdf/biomechanics-lab-4-hardness.pdf" target="_blank" rel="noopener"><strong>Biomechanics Lab 4: Hardness (PDF)</strong></a><br>
+📄 <a href="{{ site.baseurl }}/assets/pdf/biomechanics-lab-5-gait-analysis-2.pdf" target="_blank" rel="noopener"><strong>Biomechanics Lab 5: Gait Analysis 2 (PDF)</strong></a><br>
+📄 <a href="{{ site.baseurl }}/assets/pdf/biomechanics-lab-6-ekg.pdf" target="_blank" rel="noopener"><strong>Biomechanics Lab 6: EKG (PDF)</strong></a><br>
+📄 <a href="{{ site.baseurl }}/assets/pdf/biomechanics-lab-7-gait-analysis-1.pdf" target="_blank" rel="noopener"><strong>Biomechanics Lab 7: Gait Analysis 1 (PDF)</strong></a><br>
+📄 <a href="{{ site.baseurl }}/assets/pdf/biomechanics-lab-8-emg.pdf" target="_blank" rel="noopener"><strong>Biomechanics Lab 8: EMG (PDF)</strong></a>
 
 ---
 
@@ -196,8 +196,8 @@ The reports discuss sources of error such as reused samples and equipment limits
 </figure>
 
 {: .notice--secondary}
-📄 <a href="{{ site.baseurl }}/assets/pdf/bioartificial-kidney-paper.pdf" target="_blank" rel="noopener"><strong>Bioartificial Kidney Paper (PDF)</strong></a><br>
-📄 <a href="{{ site.baseurl }}/assets/pdf/anatomy-infographic.pdf" target="_blank" rel="noopener"><strong>Group Infographic (PDF)</strong></a><br>
+📄 <a href="{{ site.baseurl }}/assets/pdf/bioartificial-kidney-paper.pdf" target="_blank" rel="noopener"><strong>Anatomy Research Paper: Bioartificial Kidneys (PDF)</strong></a><br>
+📄 <a href="{{ site.baseurl }}/assets/pdf/anatomy-infographic.pdf" target="_blank" rel="noopener"><strong>Anatomy Infographic: Hypertrophic Cardiomyopathy (PDF)</strong></a><br>
 
 ---
 
@@ -212,7 +212,7 @@ The reports discuss sources of error such as reused samples and equipment limits
 - **Circadian rhythm paper:** a group paper on circadian rhythm
 
 {: .notice--secondary}
-📄 <a href="{{ site.baseurl }}/assets/pdf/circadian-rhythm-paper.pdf" target="_blank" rel="noopener"><strong>Circadian Rhythm Paper (PDF)</strong></a>
+📄 <a href="{{ site.baseurl }}/assets/pdf/circadian-rhythm-paper.pdf" target="_blank" rel="noopener"><strong>Physiology Research Paper: Circadian Rhythm (PDF)</strong></a>
 
 ---
 
