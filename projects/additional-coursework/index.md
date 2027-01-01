@@ -4,6 +4,9 @@ title: Additional Coursework Portfolio
 no_lightbox: true
 permalink: /projects/additional-coursework/
 classes: project-page
+toc: true
+toc_label: "On this page"
+toc_sticky: true
 ---
 
 ## Overview
