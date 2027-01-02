@@ -16,7 +16,7 @@ These were course exercises using standard methods. I applied established techni
 
 {: .notice--info}
 **Project Type:** Course Laboratory Series (three courses)  
-**Duration:** Jan.–Apr. 2024 (Signals and Systems II); Sep.–Dec. 2024 (Rehabilitation Engineering and Biomedical Signal Analysis)  
+**Duration:** 4 months (separate single academic terms for Signals and Systems II; Rehabilitation Engineering and Biomedical Signal Analysis)  
 **Focus Areas:** Biosignal Acquisition · Filtering and Event Detection · Noise and Artifact Handling · Posturography  
 **Role:** Signals II and Rehabilitation labs were collaborative. The Biomedical Signal Analysis reports were written individually.
 
@@ -27,7 +27,7 @@ Related project: [ECG Signal Processing in Elderly Diabetes and Cerebromicrovasc
 ## Motivation
 Biosignals are small, noisy and easily contaminated. ECG picks up power-line interference, baseline wander and muscle activity; EEG is dominated by eye-blink and muscle artifacts; and EMG and accelerometer signals vary with electrode placement, sensor orientation and the subject's movement. Interpreting any of them depends on acquiring them carefully and handling noise without distorting the signal underneath.
 
-The purpose of these labs was to practise that full chain on real and provided recordings: acquire or load a signal, characterize its noise, choose and justify a processing method, extract quantitative features and report what the result can and cannot support.
+The purpose of these labs was to practice that full chain on real and provided recordings: acquire or load a signal, characterize its noise, choose and justify a processing method, extract quantitative features and report what the result can and cannot support.
 
 ---
 
