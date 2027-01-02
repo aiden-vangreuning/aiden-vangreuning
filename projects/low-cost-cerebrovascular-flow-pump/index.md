@@ -44,6 +44,7 @@ Physiological flow and pressure dynamics were modeled and evaluated using fundam
 - A documented analysis of why pulsatile flow and pressure sensing failed  
 - Literature-based flow targets for the MCA and ICA  
 - A cost table and mass-production considerations
+
 ---
 
 ## System Visualization
