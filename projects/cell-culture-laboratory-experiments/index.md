@@ -3,6 +3,9 @@ layout: single
 title: Cell Culture & Tissue Engineering Laboratory Portfolio
 permalink: /projects/cell-culture-laboratory-experiments/
 classes: project-page
+toc: true
+toc_label: "On this page"
+toc_sticky: true
 ---
 
 ## Overview
@@ -10,8 +13,7 @@ This project involved hands-on laboratory work in cell culturing and introductor
 
 Experiments emphasized proper laboratory technique, data-driven observation and clear technical documentation; forming a foundational skill set for biomedical research and wet-lab engineering applications.
 
-To illustrate the scope and quality of the laboratory work, a representative lab report is provided below as a sample of post-lab analysis, literature research and experimental design.
-
+To illustrate the work, two laboratory reports are provided below: Lab 4 (phagocytosis), with post-lab analysis and research, and Lab 5 (yeast cell cycle), with hand-drawn observations, cell measurements and graphs. Reports are shown as submitted for coursework.
 
 {: .notice--info}
 **Project Type:** Academic Laboratory Portfolio  
@@ -62,9 +64,16 @@ Collected data were analyzed and summarized through structured technical lab rep
 📄 <a href="{{ site.baseurl }}/assets/pdf/tissue-engineering-cell-culture-lab-report-lab-4.pdf"
      target="_blank"
      rel="noopener">
-     <strong>Representative Laboratory Report (PDF)</strong>
+     <strong>Lab 4: Phagocytosis (PDF)</strong>
    </a><br>
-<em>Lab 4 (Phagocytosis): post-lab questions and research section.</em>
+<em>Post-lab questions and research section.</em>
+
+📄 <a href="{{ site.baseurl }}/assets/pdf/tissue-engineering-cell-culture-lab-report-lab-5.pdf"
+     target="_blank"
+     rel="noopener">
+     <strong>Lab 5: Yeast Cell Cycle (PDF)</strong>
+   </a><br>
+<em>Hand-drawn observations, cell dimensions by strain and temperature, graphs and research section.</em>
 
 ## Tools & Technologies
 **Cell Culture Techniques · Optical Microscopy**  
