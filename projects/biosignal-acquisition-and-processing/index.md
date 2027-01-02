@@ -16,7 +16,7 @@ These were course exercises using standard methods. I applied established techni
 
 {: .notice--info}
 **Project Type:** Course Laboratory Series (three courses)  
-**Duration:** 4 months (separate single academic terms for Signals and Systems II; Rehabilitation Engineering and Biomedical Signal Analysis)  
+**Duration:** 4 months (separate single academic terms for Signals and Systems II; Rehabilitation Engineering and Biomedical Signal Analysis respectively)  
 **Focus Areas:** Biosignal Acquisition · Filtering and Event Detection · Noise and Artifact Handling · Posturography  
 **Role:** Signals II and Rehabilitation labs were collaborative. The Biomedical Signal Analysis reports were written individually.
 
