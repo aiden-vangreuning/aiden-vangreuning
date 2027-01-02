@@ -3,12 +3,17 @@ layout: single
 title: Radiation Therapy Simulation & Treatment Planning Concepts
 permalink: /projects/radiation-therapy-simulation-and-research/
 classes: project-page
+toc: true
+toc_label: "On this page"
+toc_sticky: true
 ---
 
 ## Overview
 This project encompassed simulation-based laboratory work and a final integrative design project focused on the principles and clinical application of **radiation therapy**. The work developed theoretical, computational and systems-level understanding of radiation interactions, dose measurement linear accelerator (LINAC) systems and treatment planning methodologies.
 
 Through structured simulation labs and a final project, core concepts in radiation physics and clinical delivery were explored, culminating in the proposal of a modernized treatment planning software framework emphasizing precision, adaptability and patient-specific care.
+
+Two laboratory reports are provided below: Lab 2 (particle interactions and dose, full IEEE-format report) and Lab 4 (LINAC Design, full IEEE-format report). Reports are shown as submitted for coursework.
 
 {: .notice--info}
 **Project Type:** Academic Simulation & Design Portfolio  
@@ -63,11 +68,17 @@ The project emphasized system integration, clinical feasibility and future-facin
 {: .notice--secondary}
 
 <div class="pdf-links">
+    📄 <a href="{{ site.baseurl }}/assets/pdf/radiation-therapy-simulation-lab-2.pdf"
+       target="_blank" rel="noopener">
+       <strong>Lab 2: Interactions and Dose in Radiation Therapy Devices (PDF)</strong>
+  </a>
+  <em>RadSim particle-interaction simulations and EGSnrc/DOSRZnrc Monte Carlo depth-dose curves; IEEE-format report.</em>
+
   📄 <a href="{{ site.baseurl }}/assets/pdf/radiation-therapy-simulation-lab-4.pdf"
        target="_blank" rel="noopener">
-       <strong>Representative Radiation Therapy Lab Report (PDF)</strong>
+       <strong>Lab 4: LINAC Design (PDF)</strong>
   </a>
-  <em>Selected from multiple simulation labs conducted over the term.</em>
+  <em>EGSnrc/BEAMnrc Monte Carlo simulations of linac X-ray targets (tungsten and aluminum, two thicknesses) and flattening filters (none, slab, cone), analyzed with BEAMdp; IEEE-format report.</em>
 
   📄 <a href="{{ site.baseurl }}/assets/pdf/radiation-treatment-planning-final-report.pdf"
        target="_blank" rel="noopener">
