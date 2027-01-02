@@ -3,6 +3,9 @@ layout: single
 title: ECG Signal Processing in Elderly Diabetes and Cerebromicrovascular Disease
 permalink: /projects/signal-processing-cerebromicrovascular-disease/
 classes: project-page
+toc: true
+toc_label: "On this page"
+toc_sticky: true
 ---
 
 ## Overview
