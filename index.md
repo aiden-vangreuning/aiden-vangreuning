@@ -126,7 +126,7 @@ I'm drawn to research that moves from the lab toward patients, across medical de
       </p>
     </a>
 
-    <a href="{{ site.baseurl }}/projects/biosignal-acquisition-and-processing" class="project-card">
+   <a href="{{ site.baseurl }}/projects/biosignal-acquisition-and-processing" class="project-card grid-mid-left">
       <h3>Biosignal Acquisition & Processing Laboratory Portfolio</h3>
       <p class="project-meta">ECG · EEG · EMG · Posturography</p>
       <p>
@@ -134,7 +134,7 @@ I'm drawn to research that moves from the lab toward patients, across medical de
       </p>
     </a>
 
-    <a href="{{ site.baseurl }}/projects/additional-coursework" class="project-card">
+    <a href="{{ site.baseurl }}/projects/additional-coursework" class="project-card grid-mid-right">
       <h3>Additional Coursework Portfolio</h3>
       <p class="project-meta">Labs, Reports & Design Work</p>
       <p>
