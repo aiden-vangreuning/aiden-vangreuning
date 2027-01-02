@@ -16,6 +16,7 @@ The proposed system explored how miniature biosensing technologies could be embe
 {: .notice--info}
 **Project Type:** Academic BioMEMS Design Project  
 **Duration:** 4 months (1 academic semester)
+
 **Focus Areas:** BioMEMS · Microfluidics · Biomedical Device Design · Signal Processing  
 **Role:** Market and competitive analysis, design verification against course requirements, literature research and concept contributions
 
@@ -83,7 +84,7 @@ As a conceptual design project, the system was not fabricated or experimentally 
 Future work would involve microfabrication of sensing components, benchtop validation of tear-based biomarker detection and experimental evaluation of wearable EEG performance. Integration with machine learning–based prediction models could further enhance relapse risk forecasting capability.
 
 ## Reflection
-This project strengthened my ability to synthesize BioMEMS theory, biomedical sensing principles and human-centered design into a cohesive system concept. It reinforced research-driven problem framing, critical evaluation of feasibility constraints and clear technical communication—skills directly applicable to early-stage biomedical device development and translational research.
+This project strengthened my ability to synthesize BioMEMS theory, biomedical sensing principles and human-centered design into a cohesive system concept. It reinforced research-driven problem framing, critical evaluation of feasibility constraints and clear technical communication. All of these are skills directly applicable to early-stage biomedical device development and translational research.
 
 ---
 
