@@ -17,7 +17,7 @@ To illustrate the work, two laboratory reports are provided below: Lab 4 (phagoc
 
 {: .notice--info}
 **Project Type:** Academic Laboratory Portfolio  
-**Duration:** 4 months (One academic term)  
+**Duration:** 4 months (1 academic term)  
 **Environment:** CL2 Wet Laboratory  
 **Focus Areas:** Cell Culture · Microscopy · Experimental Analysis  
 **Role:** Experimental execution in lab pairs, microscopy-based data collection and analysis, technical reporting
