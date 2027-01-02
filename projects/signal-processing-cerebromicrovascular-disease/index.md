@@ -11,7 +11,7 @@ toc_sticky: true
 ## Overview
 This project focused on the processing and analysis of electrocardiogram (ECG) signals acquired from elderly control and diabetic subjects in the CVES cerebromicrovascular disease database. Diabetes-related cardiovascular and cerebrovascular pathology introduces characteristic abnormalities in ECG signals, motivating the development of automated methods for robust heartbeat detection, waveform feature extraction and quantitative classification.
 
-Over the final quarter of the semester, a complete ECG signal processing pipeline was implemented to detect QRS events, identify PQRST features and classify diabetic versus control subjects with machine learning; I handled the feature analysis stage. Results were compared with published literature.
+Over the final quarter of the term, a complete ECG signal processing pipeline was implemented to detect QRS events, identify PQRST features and classify diabetic versus control subjects with machine learning; I handled the feature analysis stage. Results were compared with published literature.
 
 {: .notice--info}
 **Project Type:** Academic Signal Processing Project  
