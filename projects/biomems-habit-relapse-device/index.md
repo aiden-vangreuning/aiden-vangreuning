@@ -15,7 +15,7 @@ The proposed system explored how miniature biosensing technologies could be embe
 
 {: .notice--info}
 **Project Type:** Academic BioMEMS Design Project  
-**Duration:** 4 months (1 academic semester)
+**Duration:** 4 months (1 academic term)
 
 **Focus Areas:** BioMEMS · Microfluidics · Biomedical Device Design · Signal Processing  
 **Role:** Market and competitive analysis, design verification against course requirements, literature research and concept contributions
