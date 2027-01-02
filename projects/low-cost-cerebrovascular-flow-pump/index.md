@@ -4,6 +4,9 @@ title: Low-Cost Cerebrovascular Flow Pump
 no_lightbox: true
 permalink: /projects/low-cost-cerebrovascular-flow-pump/
 classes: project-page
+toc: true
+toc_label: "On this page"
+toc_sticky: true
 ---
 
 ## Overview
