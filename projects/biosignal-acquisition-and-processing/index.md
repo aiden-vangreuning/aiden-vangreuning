@@ -4,6 +4,9 @@ title: Biosignal Acquisition & Processing Laboratory Portfolio
 no_lightbox: true
 permalink: /projects/biosignal-acquisition-and-processing/
 classes: project-page
+toc: true
+toc_label: "On this page"
+toc_sticky: true
 ---
 
 ## Overview
