@@ -3,6 +3,9 @@ layout: single
 title: Conceptual BioMEMS Wearable for Habit Relapse Prediction
 permalink: /projects/conceptual-eeg-and-biomems-device-design
 classes: project-page
+toc: true
+toc_label: "On this page"
+toc_sticky: true
 ---
 
 ## Overview
