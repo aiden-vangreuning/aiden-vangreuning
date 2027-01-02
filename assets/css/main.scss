@@ -160,6 +160,13 @@ PROJECT GRID (HOMEPAGE CARDS)
     grid-template-columns: 1fr;
   }
 }
+
+/* Center the last two cards (Biosignal, Additional Coursework) under ECG and Radiation on wide screens */
+@media (min-width: 1201px) {
+  .project-grid .grid-mid-left  { grid-column: 2; }
+  .project-grid .grid-mid-right { grid-column: 3; }
+}
+
 .project-card {
   display: block;
   padding: 1.6rem 1.4rem;
