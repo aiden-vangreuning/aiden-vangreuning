@@ -16,7 +16,7 @@ Together the work covers computational simulation, mechanical and materials test
 
 {: .notice--info}
 **Project Type:** Academic Coursework Portfolio  
-**Duration:** Multiple terms, 2022–2025 (each section lists its own term)  
+**Duration:** Multiple academic terms (each section lists its own term/duration)  
 **Focus Areas:** Simulation · Mechanical Testing · Literature Review · Interface Design  
 **Role:** Individual and group work; see each section for my specific role
 
@@ -28,7 +28,7 @@ Together the work covers computational simulation, mechanical and materials test
 
 {: .notice--info}
 **Course:** Cardiovascular Biomechanics  
-**Duration:** Feb.–Apr. 2025  
+**Duration:** 3 months  
 **Focus Areas:** CFD · Hemodynamics · SimVascular  
 **Role:** Collaborative work on two simulation projects. SimVascular work, calculations and report writing were split equally.
 
@@ -65,7 +65,7 @@ Together the work covers computational simulation, mechanical and materials test
 
 {: .notice--info}
 **Course:** Human-Computer Interaction  
-**Duration:** Jan.–Apr. 2025  
+**Duration:** 4 months (1 academic term)  
 **Focus Areas:** Literature Review · Research Ethics · Interface Design  
 **Role:** VR report and Lab 2 individually. Lab 1 pilot data included five participants collected by a classmate.
 
@@ -100,7 +100,7 @@ Together the work covers computational simulation, mechanical and materials test
 
 {: .notice--info}
 **Course:** Rehabilitation Engineering  
-**Duration:** Oct.–Dec. 2024  
+**Duration:** 2 months  
 **Focus Areas:** Literature Review · Case Study · Universal Design  
 **Role:** Collaborative DVT report; individual long-term-care room design.
 
@@ -127,7 +127,7 @@ The course's EMG/FES and posturography labs are included on the [Biosignal page]
 
 {: .notice--info}
 **Course:** Biomaterials  
-**Duration:** May–Aug. 2023  
+**Duration:** 4 months (1 academic term)  
 **Focus Areas:** Materials Characterization · Corrosion · Literature Review  
 **Role:** Co-authored a PTFE review; corrosion and XRD group lab work.
 
@@ -148,7 +148,7 @@ The reports discuss sources of error such as reused samples and equipment limits
 
 {: .notice--info}
 **Course:** Biomechanics  
-**Duration:** May–Aug. 2023  
+**Duration:** 4 months (1 academic term)  
 **Focus Areas:** Mechanical Testing · Fatigue · Gait Analysis · ECG and EMG  
 **Role:** Group labs.
 
@@ -183,7 +183,7 @@ The reports discuss sources of error such as reused samples and equipment limits
 
 {: .notice--info}
 **Course:** Anatomy  
-**Duration:** Oct.–Nov. 2022  
+**Duration:** 1 month  
 **Focus Areas:** Scientific Writing · Visual Communication  
 **Role:** Bioartificial kidney paper individually; collaborative infographic that had supporting video slides.
 
@@ -200,7 +200,7 @@ The reports discuss sources of error such as reused samples and equipment limits
 
 {: .notice--info}
 **Course:** Physiology  
-**Duration:** Feb.–Mar. 2023  
+**Duration:** 1 month  
 **Focus Areas:** Scientific Writing · Literature Review  
 **Role:** Collaborative paper.
 
