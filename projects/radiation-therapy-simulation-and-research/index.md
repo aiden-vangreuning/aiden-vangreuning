@@ -17,7 +17,7 @@ Two laboratory reports are provided below: Lab 2 (particle interactions and dose
 
 {: .notice--info}
 **Project Type:** Academic Simulation & Design Portfolio  
-**Duration:** 4 months (One academic term)  
+**Duration:** 4 months (1 academic term)  
 **Focus Areas:** Radiation Physics · Dose Calculation · Treatment Planning  
 **Role:** Simulation labs and technical reporting; Final project: technical reporting, source verification and concept review.
 
