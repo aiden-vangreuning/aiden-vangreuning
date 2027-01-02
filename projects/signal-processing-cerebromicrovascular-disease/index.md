@@ -31,7 +31,7 @@ The objective of this project was to design and evaluate a robust ECG processing
 ## Design Rationale
 ECG signals are highly susceptible to noise from power-line interference, baseline wander and muscle activity; requiring careful preprocessing prior to analysis. The Pan–Tompkins algorithm was selected for heartbeat detection as a widely used QRS detection method. 
 
-Time-domain features derived from PQRST waveforms—particularly RR, ST and QT intervals—were targeted due to their established relevance in assessing cardiac function and autonomic regulation. These features formed the basis for downstream machine learning classification between control and diabetic patient groups.
+Time-domain features derived from PQRST waveforms (RR, ST and QT intervals) were targeted due to their established relevance in assessing cardiac function and autonomic regulation. These features formed the basis for downstream machine learning classification between control and diabetic patient groups.
 
 ## Signal Processing & Analysis Pipeline
 ECG signals were obtained from the CVES database, consisting of recordings from elderly control and diabetic subjects. 28 of 120 recordings (13 randomly selected control, 15 diabetic), were sampled at 1000 Hz over 24 hours and analyzed.
